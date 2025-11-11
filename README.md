@@ -15,7 +15,6 @@
 ### 🧠 Skills & Technologies
 
 <p align="center">
-  <!-- Programming Languages -->
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="50" height="50" alt="Java"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="50" height="50" alt="Python"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="50" height="50" alt="JavaScript"/>
@@ -34,8 +33,8 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=neyrouztoumi&show_icons=true&theme=tokyonight" alt="GitHub stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=neyrouztoumi&layout=compact&theme=tokyonight" alt="Top languages" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=NeyrouzTM&show_icons=true&theme=tokyonight" alt="GitHub stats" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NeyrouzTM&layout=compact&theme=tokyonight" alt="Top languages" height="165"/>
 </p>
 
 ---
